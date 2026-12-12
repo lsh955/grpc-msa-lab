@@ -1,0 +1,8 @@
+### member-service gRPC 호출 테스트
+
+### 회원 단건 조회
+GRPC localhost:9090/member.v1.MemberService/GetMember
+
+{
+  "member_id": 1
+}

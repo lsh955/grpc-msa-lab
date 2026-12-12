@@ -1,3 +1,7 @@
 spring:
   application:
     name: member-service
+
+  grpc:
+    server:
+      port: 9090
