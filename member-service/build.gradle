@@ -21,6 +21,8 @@ dependencies {
 	implementation project(':grpc-interface')
 	implementation 'org.springframework.boot:spring-boot-starter-actuator'
 	implementation 'org.springframework.boot:spring-boot-starter-grpc-server'
+	implementation libs.mybatis.starter
+	implementation libs.mybatis.test.starter
 	compileOnly 'org.projectlombok:lombok'
 	runtimeOnly 'com.oracle.database.jdbc:ojdbc17'
 	annotationProcessor 'org.projectlombok:lombok'
